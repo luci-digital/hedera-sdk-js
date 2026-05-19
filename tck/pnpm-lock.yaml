@@ -115,8 +115,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  '@hashgraph/cryptography@file:../.yalc/@hashgraph/cryptography':
-    resolution: {directory: ../.yalc/@hashgraph/cryptography, type: directory}
+  '@hashgraph/cryptography@1.4.8-beta.8':
+    resolution: {integrity: sha512-RK1SL5B6IGsYM4HyepC24rsMGr1qOvHFbNiJPlK+AGV5lApjxGpyNVWC80GusYqwRD9B1ljw43wJBSbHdaZIgw==}
     engines: {node: '>=12.0.0'}
     peerDependencies:
       expo: ^49.0.16
@@ -130,8 +130,8 @@ packages:
       expo-random:
         optional: true
 
-  '@hashgraph/proto@file:../.yalc/@hashgraph/proto':
-    resolution: {directory: ../.yalc/@hashgraph/proto, type: directory}
+  '@hashgraph/proto@2.15.0-beta.4':
+    resolution: {integrity: sha512-da51j1RCHm+uXpQNM0KJ7qbhUJLTp6Avw8GdL+PQCbZ4lBwKAo8jjJ5rRjf1odsN1+zKl+JF7SMmKZB8PY229Q==}
     engines: {node: '>=10.0.0'}
 
   '@hashgraph/sdk@file:..':
@@ -180,8 +180,8 @@ packages:
   '@protobufjs/pool@1.1.0':
     resolution: {integrity: sha512-0kELaGSIDBKvcgS4zkjz1PeddatrjYcmMWOlAuAPwAeccUrPHdUqo/J6LiymHHEiJT5NrF1UVwxY14f+fy4WQw==}
 
-  '@protobufjs/utf8@1.1.0':
-    resolution: {integrity: sha512-Vvn3zZrhQZkkBE8LSuW3em98c0FwgO4nxzv6OdSxPKJIEKY2bGbHn+mhGIPerzI4twdxaP8/0+06HBpwf345Lw==}
+  '@protobufjs/utf8@1.1.1':
+    resolution: {integrity: sha512-oOAWABowe8EAbMyWKM0tYDKi8Yaox52D+HWZhAIJqQXbqe0xI/GV7FhLWqlEKreMkfDjshR5FKgi3mnle0h6Eg==}
 
   '@tsconfig/node10@1.0.11':
     resolution: {integrity: sha512-DcRjDCujK/kCk/cUe8Xz8ZSpm8mS3mNNpta+jGCA6USEDfktlNvm1+IuZ9eTcDbNk41BHwpHHeW+N1lKCz4zOw==}
@@ -534,7 +534,7 @@ packages:
   glob@8.1.0:
     resolution: {integrity: sha512-r8hpEjiQEYlF2QU0df3dS+nxxSIreXQS1qRhMJM0Q5NDdR386C7jb7Hwwod8Fgiuex+k0GFjgft18yvxm5XoCQ==}
     engines: {node: '>=12'}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   gopd@1.0.1:
     resolution: {integrity: sha512-d65bNlIadxvpb/A2abVdlqKqV563juRnZ1Wtk6s1sIR8uNsXR70xqIzVqxVf1eTqDunwT2MkczEeaezCKTZhwA==}
@@ -1117,7 +1117,7 @@ snapshots:
       protobufjs: 7.3.2
       yargs: 17.7.2
 
-  '@hashgraph/cryptography@file:../.yalc/@hashgraph/cryptography':
+  '@hashgraph/cryptography@1.4.8-beta.8':
     dependencies:
       asn1js: 3.0.5
       bignumber.js: 9.1.2
@@ -1131,7 +1131,7 @@ snapshots:
       tweetnacl: 1.0.3
       utf8: 3.0.0
 
-  '@hashgraph/proto@file:../.yalc/@hashgraph/proto':
+  '@hashgraph/proto@2.15.0-beta.4':
     dependencies:
       long: 4.0.0
       protobufjs: 7.3.2
@@ -1143,8 +1143,8 @@ snapshots:
       '@ethersproject/bytes': 5.7.0
       '@ethersproject/rlp': 5.7.0
       '@grpc/grpc-js': 1.8.2
-      '@hashgraph/cryptography': file:../.yalc/@hashgraph/cryptography
-      '@hashgraph/proto': file:../.yalc/@hashgraph/proto
+      '@hashgraph/cryptography': 1.4.8-beta.8
+      '@hashgraph/proto': 2.15.0-beta.4
       axios: 1.7.3
       bignumber.js: 9.1.2
       bn.js: 5.2.1
@@ -1191,7 +1191,7 @@ snapshots:
 
   '@protobufjs/pool@1.1.0': {}
 
-  '@protobufjs/utf8@1.1.0': {}
+  '@protobufjs/utf8@1.1.1': {}
 
   '@tsconfig/node10@1.0.11': {}
 
@@ -1792,7 +1792,7 @@ snapshots:
       '@protobufjs/inquire': 1.1.0
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
-      '@protobufjs/utf8': 1.1.0
+      '@protobufjs/utf8': 1.1.1
       '@types/node': 22.2.0
       long: 5.2.3
 
